@@ -8,9 +8,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-data_path = Path(__file__).resolve().parent / "data" / "ai4i2020.csv"
-
 def load_data():
+    data_path = Path(__file__).resolve().parent / "data" / "ai4i2020.csv"
     df = pd.read_csv(data_path)
 
     # Rename kolom fitur
