@@ -1,0 +1,9 @@
+model.joblib
+metrics.json
+wandb/
+__pycache__/
+.pytest_cache/
+model_base.joblib
+artifacts/
+model_base.joblib
+artifacts/
