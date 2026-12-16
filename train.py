@@ -1,3 +1,4 @@
+from pathlib import Path
 import json
 import joblib
 import pandas as pd
@@ -7,8 +8,10 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
+data_path = Path(__file__).resolve().parent / "data" / "ai4i2020.csv"
+
 def load_data():
-    df = pd.read_csv("/content/ai4i2020.csv")
+    df = pd.read_csv(data_path)
 
     # Rename kolom fitur
     df = df.rename(columns={'Air temperature [K]': 'air_temp_k', 'Process temperature [K]': 'process_temp_k', 'Rotational speed [rpm]': 'rotational_speed_rpm', 'Torque [Nm]': 'torque_nm', 'Tool wear [min]': 'tool_wear_min'})
